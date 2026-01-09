@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: EmailGeneraterTemplate
+groq:
+  api:
+    key: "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"
+    url: "https://api.groq.com/openai/v1/chat/completions"
+  model: "meta-llama/llama-4-scout-17b-16e-instruct"
+
+
+
+server:
+  port: 1010
